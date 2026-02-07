@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="SmokeSuite"
+       parallel="methods"
+       thread-count="3">
+
+    <test name="ParallelTests">
+
+        <!-- GROUP SELECTION -->
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+
+        <!-- CLASSES -->
+        <classes>
+            <class name="com.company.tests.LoginTest"/>
+            <class name="com.company.tests.AnnotationTest"/>
+            <class name="com.company.tests.GroupTest"/>
+            <class name="tests.ParallelLoginTest"></class>
+        </classes>
+
+    </test>
+
+</suite>
